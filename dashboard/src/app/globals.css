@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --color-architect: #a855f7;
+  --color-frontend: #3b82f6;
+  --color-backend: #22c55e;
+  --color-qa: #f97316;
+  --color-devops: #6b7280;
+  --color-human: #ef4444;
+}
+
+body {
+  background: #0a0a0f;
+  color: #e2e8f0;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #1a1a2e;
+}
+::-webkit-scrollbar-thumb {
+  background: #333355;
+  border-radius: 3px;
+}
+
+/* Chat auto-scroll container */
+.chat-container {
+  scroll-behavior: smooth;
+}

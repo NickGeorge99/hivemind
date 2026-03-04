@@ -1,0 +1,7 @@
+.DS_Store
+state.json
+**/node_modules/
+**/.next/
+workspace/.env.local
+workspace/
+screenshots/
